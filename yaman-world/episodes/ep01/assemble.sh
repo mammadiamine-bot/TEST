@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 mkdir -p build out
-W=1080; H=1920; FPS=24
+W=1080; H=1920; FPS=25
 
 # 1) normalize each clip: scale/crop to 1080x1920, 24fps, keep native SFX audio (or silence)
 for i in 1 2 3 4 5 6; do

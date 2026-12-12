@@ -16,3 +16,18 @@
 **Blocked / waiting**
 - User approval of design A before keyframes + animation.
 - Full 60s animation needs ~150 cr + keyframes ~12 cr + retakes buffer; balance after this session ≈143 cr → not enough for a 60s episode with any retakes.
+
+## 2026-12-12 — Session 1b: EP01 produced (condensed 35s cut, user chose option 2)
+**Done & verified**
+- 6 keyframes (seedream_5_5 9:16 2k; kf2 + kf6 regenerated to fix barefoot / extra-shoe flaws).
+- 6 MAGI-2 clips 1080p with native SFX (5.2+7.1+5.2+7.1+5.2+4.2s); every clip reviewed frame-by-frame: Yaman consistent, no limb/face defects.
+- Original score: ElevenLabs Music v2.5, 36s instrumental.
+- Logo `assets/brand/logo.png` (transparent, spelling verified).
+- Final: `episodes/ep01/out/YAMAN_WORLD_EP01_vertical.mp4` — 35.1s, 1080x1920, H.264/AAC, -13.1 LUFS; end card with logo + "The Adventure Continues...".
+- Thumbnail `out/thumbnail_vertical.jpg`, publish copy `out/PUBLISH.md`.
+- Credits used this session ≈ 98 of 148 → ≈ 50 left.
+
+**Not done / remaining**
+- 16:9 version (needs 16:9 keyframes + re-render ≈ 85 cr) — not affordable now.
+- Full 60s cut (river/turtle bridge, longer journey) — needs ≈ 70 more cr.
+- Not published (awaiting user approval, as instructed).
