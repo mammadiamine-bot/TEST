@@ -9,3 +9,6 @@ For any UI/UX, visual, brand, banner, slide, or design-system task, use the skil
 - `brand`, `design`, `banner-design`, `slides` — brand identity, logos/CIP, banners, HTML decks.
 
 Run the pre-delivery checklist in `.claude/skills/ui-ux-pro-max/references/pro-rules.md` before shipping UI.
+
+## Explainer videos
+Use `.claude/skills/explainer-video/` (from doorlessai/explainer-video, MIT). In a fresh cloud container run `scripts/setup-cloud.sh` inside that folder first, and `export CHROME_PATH=/opt/pw-browsers/chromium`. For Arabic narration pass an Arabic voice (e.g. `--lang ar --voice ar-SA-HamedNeural`); the default is English.
