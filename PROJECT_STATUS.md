@@ -127,3 +127,4 @@ Linux cloud container. Python 3.13, Node 22, Rust 1.97. **No Windows, no PowerSh
 
 ## Change log
 - 2026-10-30 M1: backend, UI, tests, docs, CI/Tauri scaffolding created from scratch (repo was empty apart from design skills).
+- 2026-12-26 Tooling: added the `explainer-video` skill (`.claude/skills/explainer-video/`, engine pinned at 59c6782, plus `scripts/setup-cloud.sh`). Verified: readcheck on `vox-halftone` passed in 16:9 and 9:16, a 24s 1080p demo rendered, Arabic neural TTS produced audio. Not verified: Arabic on-screen text in a rendered scene. No app code changed.
